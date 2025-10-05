@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "section5-llms", "section5-llms", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextCompletion", "TextCompletion\TextCompletion.csproj", "{882EBD27-F8E4-4E29-9A6A-52E7100EE113}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextCompletion_Ollama", "TextCompletion_Ollama\TextCompletion_Ollama.csproj", "{201557F5-EA9F-4C6D-B153-E8F0ACB32AC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FunctionCall", "FunctionCall\FunctionCall.csproj", "{B2A399FA-D05D-49FB-99FD-2A130A56F71E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{882EBD27-F8E4-4E29-9A6A-52E7100EE113}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{882EBD27-F8E4-4E29-9A6A-52E7100EE113}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{882EBD27-F8E4-4E29-9A6A-52E7100EE113}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{882EBD27-F8E4-4E29-9A6A-52E7100EE113}.Release|Any CPU.Build.0 = Release|Any CPU
+		{201557F5-EA9F-4C6D-B153-E8F0ACB32AC3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{201557F5-EA9F-4C6D-B153-E8F0ACB32AC3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{201557F5-EA9F-4C6D-B153-E8F0ACB32AC3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{201557F5-EA9F-4C6D-B153-E8F0ACB32AC3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2A399FA-D05D-49FB-99FD-2A130A56F71E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2A399FA-D05D-49FB-99FD-2A130A56F71E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2A399FA-D05D-49FB-99FD-2A130A56F71E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2A399FA-D05D-49FB-99FD-2A130A56F71E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{882EBD27-F8E4-4E29-9A6A-52E7100EE113} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{201557F5-EA9F-4C6D-B153-E8F0ACB32AC3} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B2A399FA-D05D-49FB-99FD-2A130A56F71E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7413E9C1-F1AF-4D61-A0E5-1FFEAC7B5BB0}
+	EndGlobalSection
+EndGlobal
